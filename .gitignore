@@ -915,3 +915,10 @@ config/database.yml
 *.zip
 
 # ===== END =====
+# ===== PROJECT MANIFESTS =====
+!package.json
+!package-lock.json
+!tsconfig.json
+!next.config.mjs
+!.eslintrc.json
+!next-env.d.ts
